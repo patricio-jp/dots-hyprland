@@ -31,3 +31,6 @@ if status is-interactive
         alias ssh 'kitten ssh'
     end
 end
+
+# Pi
+fish_add_path "$HOME/.local/share/fnm/node-versions/v24.18.1/installation/bin"
